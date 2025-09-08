@@ -1,0 +1,415 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+@font-face {
+    font-family: roboto;
+    src: url('assets/fonts/Roboto_Condensed/RobotoCondensed-Italic-VariableFont_wght.ttf');
+}
+
+
+.hero-nav nav {
+    display: flex;
+    align-items: top;
+    justify-content: space-around;
+    /* overflow: hidden; */
+    background-color: rgba(0, 0, 0, 0.304);
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 40%;
+}
+
+.logo {
+    font-size: 40px;
+    padding: 0px 10px;
+    color: red;
+}
+
+.nav-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-nav button {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(255, 66, 88);
+    cursor: pointer;
+    color: white;
+
+}
+
+.links a {
+    overflow: hidden;
+    color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+#home {
+    color: rgb(255, 66, 88);
+    padding: 2px;
+    border-radius: 3px;
+}
+
+.links a:nth-child(0) {
+    padding-bottom: 0px;
+}
+
+.dropdown {
+    font-size: 16px;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 10px 16px;
+    margin: 0;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    margin-top: 0.5rem;
+    padding: 10px;
+    text-align: left;
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.304);
+}
+
+.dropdown a:nth-child(0) {
+    font-size: 16px;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 14px 16px;
+    background-color: inherit;
+    font-family: inherit;
+    margin: 0;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.hero {
+    background: url('assets/images/carbg.webp');
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero-main {
+    text-align: left;
+    width: 40%;
+    margin: 20px;
+    padding: 80px;
+}
+
+.hero-main h3 {
+    font-size: 80px;
+    font-family: roboto;
+    color: rgb(255, 66, 88);
+    margin-bottom: 2rem;
+    text-shadow: white 1px 0.5px;
+}
+
+.hero-main p {
+    font-size: 16px;
+    color: white;
+}
+
+.hero-main button {
+    margin-top: 24px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(255, 66, 88);
+    cursor: pointer;
+    color: white;
+}
+
+.card-main {
+    height: 100vh;
+    padding-top: 10rem;
+}
+
+.card-header,
+.sites-head {
+    text-align: center;
+    margin-bottom: 5rem;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.card-header h3,
+.sites-head h3 {
+    font-size: 30px;
+    font-family: roboto;
+    color: rgb(255, 66, 88);
+    margin-bottom: 1rem;
+}
+
+.card-header p,
+.sites-head p {
+    font-size: 14px;
+}
+
+.cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    width: 20%;
+    background-color: rgba(185, 185, 185, 0.352);
+    padding: 20px 10px;
+    margin-left: 1rem;
+    border-radius: 20px;
+}
+
+.card-img {
+    font-size: 50px;
+    text-align: center;
+    color: rgb(255, 66, 88);
+    margin-bottom: 2rem;
+}
+
+.card-text h3 {
+    font-family: roboto;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card-text p {
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.sites-main {
+    padding-top: 4rem;
+    height: 100vh;
+}
+
+.sites {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.site {
+    width: 20%;
+    height: 50%;
+    position: relative;
+}
+
+.site-img img {
+    width: 15vw;
+    height: 50vh;
+    opacity: 1;
+    display: block;
+    transition: .5s ease;
+}
+
+
+.middle {
+    transition: .5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.site:hover .site-img img {
+    opacity: 0.3;
+}
+
+.site:hover .middle {
+    opacity: 1;
+}
+
+.site-btn button {
+    background-color: rgb(255, 66, 88);
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: roboto;
+}
+
+.tour {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 6rem;
+    font-family: 'roboto';
+}
+
+.tour form {
+    width: 35vw;
+    background-color: rgba(201, 201, 201, 0.5);
+    padding: 20px;
+    height: 80vh;
+    padding: 50px;
+    border-radius: 20px;
+}
+
+.destination small {
+    font-size: 10px;
+    margin-left: 10px;
+    margin-bottom: .5rem;
+}
+
+.tour h3 {
+    font-size: 25px;
+    margin-bottom: 2rem;
+}
+
+.destination select {
+    width: 92%;
+    height: 40px;
+    border-radius: 20px;
+    padding-left: 7.5px;
+    padding-right: 3px;
+    border: none;
+    background-color: snow;
+    margin-bottom: 2rem;
+}
+
+.length {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.length div {
+    margin-right: 2rem;
+}
+
+.length div input,
+.length div select {
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    padding-left: 7.5px;
+    padding-right: 3px;
+    border: none;
+    background-color: snow;
+}
+
+.length div small,
+.amount div small {
+    font-size: 15px;
+    font-weight: 700;
+    margin-left: 10px;
+    margin-bottom: 2.5rem;
+}
+
+.amount {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.amount div {
+    margin-right: 2rem;
+}
+
+.amount div input {
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    padding-left: 7.5px;
+    padding-right: 3px;
+    border: none;
+    background-color: snow;
+}
+
+.form-btn {
+    width: 100%;
+}
+
+.form-btn input {
+    width: 92%;
+    margin-top: 3rem;
+    padding: 12.5px;
+    border-radius: 25px;
+    border: none;
+    background-color: rgb(255, 66, 88);
+    color: white;
+    font-size: large;
+    font-weight: 700;
+}
+
+button:hover,
+.form-btn input:hover {
+    color: rgb(255, 66, 88);
+    background-color: rgba(255, 255, 255, 0.904);
+    transition: .2s;
+    cursor: pointer;
+    box-shadow: 4px 5px 2px inset gray;
+    text-decoration: underline;
+}
+
+.footer{
+    background-color: black;
+    color: white;
+    padding: 5rem 2.5rem ;
+}
+
+.places {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.places ul li,
+.places h3 {
+    font-family: roboto;
+    margin-bottom: 10px;
+    list-style: none;
+}
+
+.places h3 {
+    font-size: 20px;
+    text-align: center;
+}
+
+.footer li:hover {
+    border-bottom: solid 1px white;
+}
+
+#today {
+    font-size: 30px;
+}
+
+#name {
+    font-size: 30px;
+    color: rgb(255, 66, 88);
+}
